@@ -61,14 +61,6 @@ This repository contains the original course version of the project. Looking bac
 
 A corrected version would fit all preprocessing steps on the training data only (for example inside an `imblearn` pipeline) and tune models with cross-validation.
 
-## How to run
-
-1. Open `loan_approval_prediction.ipynb` in [Google Colab](https://colab.research.google.com/) (File → Upload notebook).
-2. Download the dataset from the Kaggle link above and upload the CSV files with the Files panel on the left.
-3. Run all cells (Runtime → Run all).
-
-Main packages: pandas, numpy, matplotlib, seaborn, scikit-learn, imbalanced-learn.
-
 ## Team
 
 Team project by Amirhossein Shahrabi, Bardia Soltani Moakhar, Amir Abbas Donyadideh and Aylin Ayati.
