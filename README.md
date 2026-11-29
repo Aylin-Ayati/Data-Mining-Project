@@ -1,5 +1,4 @@
-# Data-Mining-Project
-# Loan Approval Prediction
+# Data-Mining-Project | Loan Approval Prediction
 
 Predicting whether a loan application will be **approved or rejected** from the information an applicant provides, using exploratory data analysis and several classification models.
 
